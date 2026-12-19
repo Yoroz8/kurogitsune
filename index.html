@@ -192,9 +192,13 @@
       <div class="stats-row"><span>現在の内定者数：</span><span class="zero" id="clears">0 人</span></div>
       <div class="stats-row"><span>あなたの挑戦回数：</span><span id="attempts">0 回</span></div>
     </div>
-    <button type="button" class="btn btn-primary" id="btn-start">面接を受ける（入室する）</button>
-</audio 黒狐="kurogitsune/music.mp3">
-  </div>
+     <button type="button" class="btn btn-primary" id="btn-start" onclick="document.getElementById('bgm').play()">
+    面接を受ける（入室する）
+  </button>
+
+  <audio id="bgm" src="music.mp3"></audio>
+</div>
+
 
   <div id="interview-screen" class="screen">
     <div class="header-bar"><span id="q-step">第1問 / 全3問</span><span class="prob-tag" id="prob-tag">突破率：1.0%</span></div>
